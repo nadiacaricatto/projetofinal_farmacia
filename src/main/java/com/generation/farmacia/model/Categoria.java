@@ -19,19 +19,19 @@ import jakarta.validation.constraints.Size;
 @Entity
 @Table(name = "tb_categorias")
 public class Categoria {
-	
+
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private Long id;
-	
-	@NotBlank(message = "O tipo é obrigatório!")
-	@Size(min = 3, max = 100, message = "O tipo deve ter entre 3 e 100 caracteres")
-	@Column(nullable = false, length = 100)
+
+	@NotBlank(message = "TIPO DE MEDICAMENTO É OBRIGATÓRIO.")
+	@Size(min = 3, max = 250, message = "O tipo deve ter entre 3 e 250 caracteres!")
+	@Column(nullable = false, length = 250)
 	private String tipo;
-	
+
 	@OneToMany(fetch = FetchType.LAZY, mappedBy = "categoria", cascade = CascadeType.REMOVE)
 	@JsonIgnoreProperties(value = "categoria", allowSetters = true)
-	private List<Produto> produto;
+	private List<Produto> produtos;
 
 	public Long getId() {
 		return id;
@@ -50,12 +50,11 @@ public class Categoria {
 	}
 
 	public List<Produto> getProduto() {
-		return produto;
+		return produtos;
 	}
 
 	public void setProduto(List<Produto> produto) {
-		this.produto = produto;
+		this.produtos = produto;
 	}
-	
-	
+
 }

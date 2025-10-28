@@ -5,14 +5,14 @@ import java.util.List;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import com.generation.farmacia.model.Produto; // <- Corrigido aqui
+import com.generation.farmacia.model.Produto;
 
 public interface ProdutosRepository extends JpaRepository<Produto, Long> {
 
-    List<Produto> findAllByNomeContainingIgnoreCase(String nome);
+	List<Produto> findAllByNomeContainingIgnoreCase(String nome);
 
-    List<Produto> findByPrecoGreaterThanOrderByPreco(BigDecimal preco);
+	List<Produto> findByPrecoGreaterThanOrderByPreco(BigDecimal preco);
 
-    List<Produto> findByPrecoLessThanOrderByPrecoDesc(BigDecimal preco);
+	List<Produto> findByPrecoLessThanOrderByPrecoDesc(BigDecimal preco);
 
 }

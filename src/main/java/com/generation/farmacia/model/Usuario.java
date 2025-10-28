@@ -12,52 +12,52 @@ import jakarta.validation.constraints.Size;
 @Entity
 @Table(name = "tb_usuarios")
 public class Usuario {
-	 
-		@Id
-		@GeneratedValue(strategy = GenerationType.IDENTITY)
-		private Long id;
-	 
-		@NotBlank(message = "O Atributo Nome é Obrigatório!")
-		private String nome;
-	 
-		@NotBlank(message = "O Atributo Usuário é Obrigatório!")
-		@Email(message = "O Atributo Usuário deve ser um email válido!")
-		private String usuario;
-	 
-		@NotBlank(message = "O Atributo Senha é Obrigatório!")
-		@Size(min = 6, message = "A Senha deve ter no mínimo 6 caracteres")
-		private String senha;
 
-		public Long getId() {
-			return id;
-		}
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private Long id;
 
-		public void setId(Long id) {
-			this.id = id;
-		}
+	@NotBlank(message = "NOME É OBRIGATÓRIO.")
+	private String nome;
 
-		public String getNome() {
-			return nome;
-		}
+	@NotBlank(message = "E-MAIL É OBRIGATÓRIO!")
+	@Email(message = "O endereço de e-mail informado deve ser um endereço válido!")
+	private String usuario;
 
-		public void setNome(String nome) {
-			this.nome = nome;
-		}
+	@NotBlank(message = "SENHA É OBRIGATÓRIO.")
+	@Size(min = 6, message = "A senha informada deve ter no mínimo 6 caracteres")
+	private String senha;
 
-		public String getUsuario() {
-			return usuario;
-		}
+	public Long getId() {
+		return id;
+	}
 
-		public void setUsuario(String usuario) {
-			this.usuario = usuario;
-		}
+	public void setId(Long id) {
+		this.id = id;
+	}
 
-		public String getSenha() {
-			return senha;
-		}
+	public String getNome() {
+		return nome;
+	}
 
-		public void setSenha(String senha) {
-			this.senha = senha;
-		}
-	 
+	public void setNome(String nome) {
+		this.nome = nome;
+	}
+
+	public String getUsuario() {
+		return usuario;
+	}
+
+	public void setUsuario(String usuario) {
+		this.usuario = usuario;
+	}
+
+	public String getSenha() {
+		return senha;
+	}
+
+	public void setSenha(String senha) {
+		this.senha = senha;
+	}
+
 }

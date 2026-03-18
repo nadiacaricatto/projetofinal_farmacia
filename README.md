@@ -1,6 +1,6 @@
-# 💊 Dorgazil — Backend
+# 💊 Dorgazil — Backend 🤒
 
-> API REST para a Farmácia Dorgazil (que existe no meu mundo maravilhoso de ideias), desenvolvida com Spring Boot e boas práticas de desenvolvimento backend!
+> API REST para a **Farmácia Dorgazil** (que existe no meu mundo maravilhoso de ideias 💭), desenvolvida com Spring Boot e boas práticas de desenvolvimento backend!
 
 ---
 
